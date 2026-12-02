@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Label social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body {
+    color: #eef3e6; font-family: "Bricolage Grotesque", system-ui, sans-serif; position: relative;
+    background-color: #1f4a3f;
+    background-image:
+      linear-gradient(rgba(228,239,205,.26) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(228,239,205,.26) 1px, transparent 1px),
+      linear-gradient(rgba(228,239,205,.12) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(228,239,205,.12) 1px, transparent 1px);
+    background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+    background-position: -1px -1px;
+  }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 600px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .name { font: 600 24px/1 "IBM Plex Mono", monospace; color: #f2c94c; letter-spacing: .04em; }
+  h1 { font-weight: 780; font-size: 92px; line-height: .98; letter-spacing: -.035em; color: #fff; }
+  p { font-size: 28px; line-height: 1.32; color: #dce6d6; max-width: 560px; }
+  .tags { font: 500 18px/1 "IBM Plex Mono", monospace; display: flex; gap: 14px; margin-top: 6px; }
+  .tags span { border: 1.5px dashed rgba(255,255,255,.5); padding: 9px 12px; border-radius: 6px; }
+  .shot { position: absolute; box-shadow: 0 2px 4px rgba(0,0,0,.25), 0 26px 50px rgba(0,0,0,.45); }
+  .sheet { right: 70px; top: 40px; width: 330px; transform: rotate(4deg); background: #fff; }
+  .soda { right: 250px; top: 330px; width: 330px; transform: rotate(-6deg); border-radius: 8px; }
+  .crop { position: absolute; width: 30px; height: 30px; border: 0 solid #d6006f; }
+  .c1 { right: 382px; top: 22px; border-left-width: 2px; border-top-width: 2px; }
+  .c2 { right: 46px; top: 520px; border-right-width: 2px; border-bottom-width: 2px; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name">label-md</div>
+    <h1>Labels for the things you make.</h1>
+    <p>Jars, candles and soap, laid out on standard sticker sheets.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>L7160 · 5160 · round</span></div>
+  </div>
+  <div class="crop c1"></div>
+  <img class="shot sheet" src="../../site/shots/sheet.jpg" alt="">
+  <img class="shot soda" src="../../site/shots/soda.jpg" alt="">
+  <div class="crop c2"></div>
+</body>
+</html>

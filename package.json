@@ -1,0 +1,52 @@
+{
+  "name": "label-md",
+  "version": "0.1.0",
+  "description": "Make product labels for jars, candles and soap, laid out to print on standard sticker sheets. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "label-md": "cli/label-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/check-repo.mjs",
+    "print-check": "node scripts/print-check.mjs",
+    "site": "node scripts/build-site.mjs",
+    "og": "node scripts/og/render-og.mjs",
+    "shots": "node scripts/shoot-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "labels",
+    "sticker-sheet",
+    "avery",
+    "product-label",
+    "print",
+    "html",
+    "pdf",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/label-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/label-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/label-md/issues"
+  },
+  "license": "MIT"
+}

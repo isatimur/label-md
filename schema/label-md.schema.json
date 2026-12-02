@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/label-md/main/schema/label-md.schema.json",
+  "title": "Product label",
+  "description": "One product label, or a batch of variants, rendered onto a sticker sheet or as single labels with bleed.",
+  "type": "object",
+  "required": ["product"],
+  "additionalProperties": false,
+  "$defs": {
+    "text24": { "type": "string", "maxLength": 24 },
+    "lang": { "type": "string", "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$" },
+    "color": { "type": "string", "pattern": "^#(?:[0-9a-fA-F]{3}){1,2}$", "description": "The accent colour for this label, such as \"#8a1c2b\"." },
+    "allergens": {
+      "type": "array",
+      "maxItems": 16,
+      "items": { "type": "string", "maxLength": 40 },
+      "description": "Allergens the user names. They print in bold in the ingredients and in a \"Contains\" line."
+    },
+    "claims": {
+      "type": "array",
+      "maxItems": 4,
+      "items": { "type": "string", "maxLength": 32 },
+      "description": "Claims the user gives and can back up, such as \"Palm-oil free\". The engine never adds a claim."
+    },
+    "details": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["label", "value"],
+        "additionalProperties": false,
+        "properties": {
+          "label": { "type": "string", "maxLength": 24 },
+          "value": { "type": "string", "maxLength": 40 }
+        }
+      },
+      "description": "Extra label-value pairs, such as { \"label\": \"Burn time\", \"value\": \"About 40 hours\" }."
+    },
+    "translation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "lang": { "$ref": "#/$defs/lang" },
+        "product": { "type": "string", "maxLength": 60 },
+        "variant": { "type": "string", "maxLength": 60 },
+        "description": { "type": "string", "maxLength": 240 },
+        "ingredients": { "type": "string", "maxLength": 600 },
+        "care": { "type": "string", "maxLength": 240 }
+      },
+      "description": "The same text in a second language. The label prints both."
+    }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "product": { "type": "string", "minLength": 1, "maxLength": 60, "description": "The product name: \"Sour Cherry & Vanilla\"." },
+    "variant": { "type": "string", "maxLength": 60, "description": "The kind of product or the flavour: \"Small-batch jam\"." },
+    "description": { "type": "string", "maxLength": 240, "description": "One short line about the product. Dropped first when a label is too small." },
+    "ingredients": { "type": "string", "maxLength": 600, "description": "The ingredients list, as the user gives it." },
+    "care": { "type": "string", "maxLength": 240, "description": "Storage, use or safety text: \"Once open, keep in the fridge.\"" },
+    "net": { "type": "string", "maxLength": 24, "description": "Net weight or volume with its unit: \"340 g\", \"150 ml\"." },
+    "batch": { "type": "string", "maxLength": 24, "description": "Batch or lot code." },
+    "made": { "type": "string", "maxLength": 24, "description": "Date made, as the user writes it." },
+    "best_before": { "type": "string", "maxLength": 24, "description": "Best-before or use-by date, as the user writes it." },
+    "allergens": { "$ref": "#/$defs/allergens" },
+    "claims": { "$ref": "#/$defs/claims" },
+    "details": { "$ref": "#/$defs/details" },
+    "color": { "$ref": "#/$defs/color" },
+    "maker": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "maxLength": 60 },
+        "address": { "type": "string", "maxLength": 160 },
+        "contact": { "type": "string", "maxLength": 80 }
+      },
+      "description": "Who made the product and where."
+    },
+    "translation": {
+      "allOf": [{ "$ref": "#/$defs/translation" }, { "required": ["lang"] }]
+    },
+    "words": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "ingredients": { "type": "string", "maxLength": 40 },
+        "contains": { "type": "string", "maxLength": 40 },
+        "net": { "type": "string", "maxLength": 40 },
+        "batch": { "type": "string", "maxLength": 40 },
+        "made": { "type": "string", "maxLength": 40 },
+        "best_before": { "type": "string", "maxLength": 40 },
+        "made_by": { "type": "string", "maxLength": 40 }
+      },
+      "description": "Override the words printed next to the data, such as \"Use by\" for \"Best before\"."
+    },
+    "variants": {
+      "type": "array",
+      "maxItems": 60,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "product": { "type": "string", "maxLength": 60 },
+          "variant": { "type": "string", "maxLength": 60 },
+          "description": { "type": "string", "maxLength": 240 },
+          "ingredients": { "type": "string", "maxLength": 600 },
+          "care": { "type": "string", "maxLength": 240 },
+          "net": { "$ref": "#/$defs/text24" },
+          "batch": { "$ref": "#/$defs/text24" },
+          "made": { "$ref": "#/$defs/text24" },
+          "best_before": { "$ref": "#/$defs/text24" },
+          "allergens": { "$ref": "#/$defs/allergens" },
+          "claims": { "$ref": "#/$defs/claims" },
+          "details": { "$ref": "#/$defs/details" },
+          "color": { "$ref": "#/$defs/color" },
+          "count": { "type": "integer", "minimum": 0, "maximum": 999, "description": "Copies of this variant to print." },
+          "translation": { "$ref": "#/$defs/translation" }
+        }
+      },
+      "description": "One entry per flavour or scent. Each one overrides the fields above. A CSV file (--csv) can fill this list."
+    },
+    "theme": { "enum": ["apothecary", "kraft", "nordic", "botanical", "soda"], "default": "apothecary" },
+    "sheet": { "enum": ["l7160", "l7163", "round-40", "l7167", "5160", "5165"], "default": "l7160" },
+    "lang": { "$ref": "#/$defs/lang", "description": "The language of the label, such as \"en\", \"pt-PT\" or \"ar\"." }
+  }
+}

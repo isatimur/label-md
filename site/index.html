@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Label · Product labels for jars, candles and soap, laid out on standard sticker sheets</title>
+<meta name="description" content="Make product labels for jars, candles and soap, laid out to print on standard sticker sheets. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/label-md/">
+<meta name="theme-color" content="#1f4a3f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Label: product labels on standard sticker sheets">
+<meta property="og:description" content="Make product labels for jars, candles and soap, laid out to print on standard sticker sheets.">
+<meta property="og:url" content="https://isatimur.github.io/label-md/">
+<meta property="og:image" content="https://isatimur.github.io/label-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Label: a sheet of kraft jam labels and four other label themes, made with label-md.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="label-md home"><span class="mark" aria-hidden="true"></span>label-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#sheets">Sheets</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/label-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dim">A4 · 21 up · 63.5 × 38.1 mm</span> Open-source agent skill</p>
+        <h1>Labels for the things you make.</h1>
+        <p class="lede">Make product labels for jars, candles and soap, laid out to print on standard sticker sheets. Tell your coding agent what is in the jar. It lays out a whole sheet, ready to print.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="examples/jam-kraft.html">Open a real sheet</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/label-md</code></p>
+      </div>
+      <div class="hero-art">
+        <a class="sheet" href="examples/jam-kraft.html"><img src="shots/sheet.jpg" width="1588" height="2246" alt="A full A4 sheet of 21 kraft-paper jam labels: Sour Cherry and Vanilla, Damson and Bay, Rhubarb and Ginger, each with ingredients, dates and a stamped net weight"></a>
+        <a class="peel" href="examples/hot-sauce-soda.html"><img src="shots/soda.jpg" width="1136" height="680" alt="A retro soda-pop hot sauce label: Mango Habanero in a fat red script, a navy ribbon and a yellow starburst for 150 ml"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="pitch" aria-label="In one sentence">
+    <div class="wrap">
+      <p>You give the facts. label-md sets them in one of five label styles and places every label on the exact grid of your sticker sheet, so it lands inside the die-cut.</p>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title"><span class="num">01</span>How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3>Tell your agent</h3>
+          <p>“Labels for my damson jam, 340 g, batch HL-05, best before November.” It asks only for what is missing, and the code on your sticker pack.</p>
+        </li>
+        <li>
+          <h3>Check and choose</h3>
+          <p>It writes a small JSON file, checks it, and shows your label in three styles. It never adds a claim such as “organic” that you did not give.</p>
+        </li>
+        <li>
+          <h3>Print on your sheet</h3>
+          <p>Print the outline test page on plain paper first. Then print the labels at 100%. Off by a millimetre? Nudge them.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="themes" class="band" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title"><span class="num">02</span>Five styles, five typefaces</h2>
+      <p class="section-lede">Every image here is real output from the engine. Open one to see the whole sheet.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/soap-apothecary.html"><img src="shots/apothecary.jpg" width="1132" height="436" loading="lazy" alt="Apothecary theme: a soap label in Caslon capitals inside a notched double frame, with chemist's red rules"></a>
+          <figcaption><b>apothecary</b> An old chemist's label. Caslon capitals, a notched frame.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/candle-nordic.html"><img src="shots/nordic.jpg" width="1132" height="436" loading="lazy" alt="Nordic theme: a candle label in a lower-case grotesk with a green dot, hairline rules and data in mono"></a>
+          <figcaption><b>nordic</b> Scandinavian minimal. White space, one colour dot.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/jam-kraft.html"><img src="shots/kraft.jpg" width="1136" height="680" loading="lazy" alt="Kraft theme: a jam label on brown kraft paper with a chunky slab name, the flavour in marker and a round stamp for the net weight"></a>
+          <figcaption><b>kraft</b> Farmers-market paper, slab type, a stamped weight.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/hot-sauce-soda.html"><img src="shots/soda.jpg" width="1136" height="680" loading="lazy" alt="Soda theme: a hot sauce label with a sunburst, a fat red script name and a yellow starburst"></a>
+          <figcaption><b>soda</b> Retro soda pop. A sunburst, a ribbon, a starburst.</figcaption>
+        </figure>
+        <figure class="t-full">
+          <a href="examples/honey-botanical.html"><img src="shots/botanical.jpg" width="1132" height="436" loading="lazy" alt="Botanical theme: a bilingual English and Portuguese honey label with a leafy sprig and red berries drawn in SVG"></a>
+          <figcaption><b>botanical</b> A herbarium page. Sprigs drawn in SVG. This one is in English and Portuguese.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="sheets" aria-labelledby="sheets-title">
+    <div class="wrap">
+      <h2 id="sheets-title"><span class="num">03</span>Measured to the sheet</h2>
+      <p class="section-lede">Each layout uses the maker's published margins, pitch and gaps. <strong>Check the code on your pack</strong>, because brands differ by a millimetre or two.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Sticker sheet sizes">
+        <table class="spec">
+          <caption class="sr">Supported sticker sheets, sizes in millimetres</caption>
+          <thead><tr><th scope="col">Sheet</th><th scope="col">Paper</th><th scope="col">Labels</th><th scope="col">Label</th><th scope="col">Top / left</th><th scope="col">Pitch</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Avery L7160</th><td>A4</td><td>21</td><td>63.5 × 38.1</td><td>15.15 / 7.21</td><td>66.04 / 38.1</td></tr>
+            <tr><th scope="row">Avery L7163</th><td>A4</td><td>14</td><td>99.1 × 38.1</td><td>15.15 / 4.65</td><td>101.6 / 38.1</td></tr>
+            <tr><th scope="row">Round 40 mm</th><td>A4</td><td>24</td><td>⌀ 40</td><td>16 / 17.5</td><td>45 / 45</td></tr>
+            <tr><th scope="row">Avery L7167</th><td>A4</td><td>1</td><td>199.6 × 289.1</td><td>3.95 / 5.2</td><td>—</td></tr>
+            <tr><th scope="row">Avery 5160</th><td>Letter</td><td>30</td><td>66.7 × 25.4</td><td>12.7 / 4.76</td><td>69.85 / 25.4</td></tr>
+            <tr><th scope="row">Avery 5165</th><td>Letter</td><td>1</td><td>215.9 × 279.4</td><td>0 / 0</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="sheet-notes">
+        <figure class="lids">
+          <a href="examples/honey-botanical.html"><img src="shots/round.jpg" width="1370" height="350" loading="lazy" alt="Four round 40 mm honey lid labels in the botanical theme, each ringed with leafy sprigs"></a>
+          <figcaption>Round lids keep the name, weight, date and batch.</figcaption>
+        </figure>
+        <ul class="facts">
+          <li><b>Test page.</b> Outlines only, numbered, with a millimetre ruler. <a href="examples/test-page-l7160.html">See one</a>.</li>
+          <li><b>Single labels.</b> Any size with 3 mm bleed, for a print shop or a cutter.</li>
+          <li><b>Batches.</b> One file per product, one row per flavour from a CSV.</li>
+          <li><b>Any script.</b> Arabic and Hebrew run right to left. All text is escaped.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="band" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title"><span class="num">04</span>Examples</h2>
+      <p class="section-lede">Five made-up makers. Each sheet is a real engine render you can print.</p>
+      <ul class="makers">
+        <li><a href="examples/jam-kraft.html"><b>Hollow Lane Preserves</b><span>Jam · three flavours · kraft · L7160</span></a></li>
+        <li><a href="examples/candle-nordic.html"><b>Lantern Row Candles</b><span>Candle · burn time · nordic · L7163</span></a></li>
+        <li><a href="examples/soap-apothecary.html"><b>Saltmarsh Soapworks</b><span>Soap · INCI list · apothecary · L7163</span></a></li>
+        <li><a href="examples/hot-sauce-soda.html"><b>Slow Burn Kitchen</b><span>Hot sauce · CSV batch · soda · L7160</span></a></li>
+        <li><a href="examples/honey-botanical.html"><b>Apiário Carvalho Velho</b><span>Honey · English and Portuguese · botanical · L7163</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title"><span class="num">05</span>Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/label-md
+/plugin install label-md@label-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/label-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx label-md render jam.json --sheet l7160</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. The skill lays labels out; it does not check food or cosmetics law.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><span class="mark" aria-hidden="true"></span>label-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/label-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

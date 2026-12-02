@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "label-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Make product labels for jars, candles and soap, laid out to print on standard sticker sheets. Install via /plugin marketplace add isatimur/label-md or npx skills add isatimur/label-md.",
+  "plugins": [
+    {
+      "name": "label-md",
+      "source": "./",
+      "description": "label-md skill: product details → JSON → validate → theme previews → a print-ready sticker sheet, single labels with bleed, or an alignment test page.",
+      "homepage": "https://isatimur.github.io/label-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

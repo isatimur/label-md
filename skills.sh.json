@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Label",
+      "description": "Make product labels for jars, candles and soap, laid out to print on standard sticker sheets.",
+      "skills": ["label-md"]
+    }
+  ]
+}

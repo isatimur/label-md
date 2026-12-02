@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/label-md/main/schema/label-md.schema.json",
+  "product": "Sour Cherry & Vanilla",
+  "variant": "Small-batch jam",
+  "description": "Cooked in a copper pan, a few jars at a time.",
+  "ingredients": "Sour cherries (55%), cane sugar, lemon juice, vanilla pod.",
+  "care": "Once open, keep in the fridge and eat within 4 weeks.",
+  "net": "340 g",
+  "batch": "HL-2611-04",
+  "made": "Nov 2026",
+  "best_before": "Nov 2027",
+  "maker": {
+    "name": "Hollow Lane Preserves",
+    "address": "4 Hollow Lane, Little Wendle",
+    "contact": "hollowlane.example"
+  },
+  "variants": [
+    { "product": "Sour Cherry & Vanilla", "color": "#8e1b2f" },
+    {
+      "product": "Damson & Bay",
+      "color": "#4d2a55",
+      "ingredients": "Damsons (52%), cane sugar, lemon juice, bay leaf.",
+      "batch": "HL-2611-05"
+    },
+    {
+      "product": "Rhubarb & Ginger",
+      "color": "#c04466",
+      "ingredients": "Rhubarb (50%), cane sugar, stem ginger (6%), lemon juice.",
+      "batch": "HL-2611-06"
+    }
+  ],
+  "theme": "kraft",
+  "sheet": "l7160",
+  "lang": "en"
+}

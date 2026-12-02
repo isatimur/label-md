@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/label-md/main/schema/label-md.schema.json",
+  "product": "Fig Leaf & Cedar",
+  "variant": "Scented candle",
+  "description": "Green fig, cedarwood and a little black pepper.",
+  "allergens": ["linalool", "coumarin"],
+  "care": "Never leave a burning candle alone. Keep it away from children, pets and anything that can catch fire. Trim the wick to 5 mm before you light it.",
+  "details": [
+    { "label": "Wax", "value": "Rapeseed and coconut" },
+    { "label": "Burn time", "value": "About 40 hours" }
+  ],
+  "net": "180 g",
+  "batch": "LR-26-118",
+  "made": "Oct 2026",
+  "maker": {
+    "name": "Lantern Row Candles",
+    "address": "11 Lantern Row, Port Ellery",
+    "contact": "hello@lanternrow.example"
+  },
+  "color": "#6f8f6b",
+  "theme": "nordic",
+  "sheet": "l7163",
+  "lang": "en"
+}

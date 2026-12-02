@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/label-md/main/schema/label-md.schema.json",
+  "product": "Seaweed & Lime",
+  "variant": "Cold-process soap",
+  "description": "A firm bar with a soft lather and a sharp, green smell.",
+  "ingredients": "Sodium olivate, sodium cocoate, aqua, sodium shea butterate, glycerin, Citrus aurantifolia peel oil, Ascophyllum nodosum powder, limonene, citral.",
+  "allergens": ["limonene", "citral"],
+  "care": "For use on skin only. Keep the bar dry between uses.",
+  "claims": ["Palm-oil free"],
+  "net": "100 g",
+  "batch": "SM-0926-2",
+  "made": "Sep 2026",
+  "best_before": "Sep 2028",
+  "maker": {
+    "name": "Saltmarsh Soapworks",
+    "address": "The Old Net Loft, Quay Street, Ferrisford",
+    "contact": "saltmarsh.example"
+  },
+  "theme": "apothecary",
+  "sheet": "l7163",
+  "lang": "en"
+}

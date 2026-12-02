@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/label-md/main/schema/label-md.schema.json",
+  "product": "Mango Habanero",
+  "variant": "Hot sauce",
+  "description": "Fermented for six weeks, then blended smooth.",
+  "ingredients": "Mango (40%), habanero chillies (20%), cider vinegar, carrot, garlic, salt.",
+  "care": "Shake well. Keep in the fridge once open.",
+  "net": "150 ml",
+  "batch": "SB-118",
+  "best_before": "Jun 2027",
+  "maker": {
+    "name": "Slow Burn Kitchen",
+    "address": "Unit 3, Tannery Yard, Brackford",
+    "contact": "slowburn.example"
+  },
+  "theme": "soda",
+  "sheet": "l7160",
+  "lang": "en"
+}

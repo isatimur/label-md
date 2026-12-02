@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/label-md/main/schema/label-md.schema.json",
+  "product": "Heather Honey",
+  "variant": "Spring harvest",
+  "description": "Dark and slightly bitter, from hives on the heath above the village.",
+  "ingredients": "Honey.",
+  "care": "Not for babies under one year. It may set firm; warm the jar gently in water.",
+  "net": "500 g",
+  "batch": "L26-07",
+  "best_before": "Jul 2028",
+  "maker": {
+    "name": "Apiário Carvalho Velho",
+    "address": "Lugar de Souto Escuro 7, Gerês, Portugal",
+    "contact": "carvalhovelho.example"
+  },
+  "translation": {
+    "lang": "pt",
+    "product": "Mel de Urze",
+    "variant": "Colheita de primavera",
+    "ingredients": "Mel.",
+    "care": "Não adequado a bebés com menos de um ano. Pode cristalizar; aqueça o frasco em banho-maria."
+  },
+  "color": "#7d9a63",
+  "theme": "botanical",
+  "sheet": "l7163",
+  "lang": "en"
+}
