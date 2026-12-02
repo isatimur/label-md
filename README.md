@@ -42,7 +42,7 @@ npx skills add isatimur/label-md
 Command line (Node 20 or newer):
 
 ```bash
-npx label-md render jam.json --sheet l7160 --out jam.html
+npx github:isatimur/label-md render jam.json --sheet l7160 --out jam.html
 ```
 
 ## Ask your agent
