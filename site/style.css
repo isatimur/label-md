@@ -141,7 +141,7 @@ section[id] { padding: 88px 0; scroll-margin-top: 12px; }
 /* Install */
 .install { margin-top: 36px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .install > div { min-width: 0; }
-.install pre { margin: 12px 0 0; padding: 18px; background: var(--mat-deep); color: #eef3e6; border-radius: 10px; overflow-x: auto; line-height: 1.6; }
+.install pre { margin: 12px 0 0; padding: 18px; background: var(--mat-deep); color: #eef3e6; border-radius: 10px; overflow-x: auto; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
 .note { margin-top: 22px; color: var(--muted); }
 
 /* Footer */
